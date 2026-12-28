@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Band</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+
+        .navbar {
+            background-color: #333;
+            border: none;
+            border-radius: 0;
+            margin-bottom: 0;
+            letter-spacing: 4px;
+        }
+
+        .navbar-brand {
+            color: white !important;
+        }
+
+        .navbar-nav li a {
+            color: white !important;
+        }
+
+        .navbar-nav li a:hover {
+            background-color: white !important;
+            color: black !important;
+        }
+
+        .carousel-inner img {
+            width: 100%;
+            height: 600px !important;
+            object-fit: cover;
+        }
+
+
+        .carousel-caption {
+            color: white;
+            padding-bottom: 35px;
+        }
+
+        .carousel-caption h3 {
+            font-size: 25px;
+        }
+
+        .carousel-caption p {
+            font-size: 15px;
+        }
+
+        @media (max-width: 767px) {
+            .carousel-inner img {
+                height: 300px !important;
+            }
+        }
+
+        .band-heading {
+            letter-spacing: 10px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .band-text {
+            max-width: 800px;
+            text-align: center;
+            margin: 0 auto;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .band-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+
+
+        .tour-section {
+            background-color: #222;
+            color: white;
+            padding: 80px 0;
+        }
+
+        .tour-heading {
+            letter-spacing: 10px;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+
+
+        .tour-list {
+            background-color: white;
+            color: #757575;
+            margin-top: 40px;
+        }
+
+        .tour-month {
+            padding: 12px 16px;
+            border-bottom: 1px solid #ddd;
+            background-color: white;
+            font-size: 16px;
+        }
+
+        .tour-month .badge {
+            font-size: 12px;
+            font-weight: normal;
+            border-radius: 0;
+        }
+
+        .tour-month .bg-danger {
+            background-color: #d9534f !important;
+        }
+
+
+
+        .tour-card {
+            border: none;
+            border-radius: 0;
+            background-color: white;
+            margin-bottom: 30px;
+        }
+
+        .tour-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .tour-card img:hover {
+            opacity: 0.7;
+        }
+
+        .tour-card .card-body {
+            padding: 18px;
+        }
+
+        .tour-card .card-title {
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .tour-card .btn {
+            background-color: #222;
+            color: white;
+            border: none;
+            border-radius: 0;
+            font-size: 14px;
+            padding: 9px 15px;
+        }
+
+        .tour-card .btn:hover {
+            background-color: #ccc;
+            color: black;
+        }
+
+        #contact {
+            padding-top: 60px;
+            padding-bottom: 60px;
+        }
+
+        #contact h3 {
+            letter-spacing: 4px;
+        }
+
+        #contact .form-control {
+            border-radius: 0;
+            padding: 10px;
+        }
+
+        #contact .nav-link {
+            color: #555;
+        }
+
+        #contact .nav-link.active {
+            color: #000;
+        }
+
+        .footer {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #f4511e;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-default">
+
+        <div class="container-fluid">
+
+            <div class="navbar-header">
+
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+
+                </button>
+
+                <a class="navbar-brand" href="#">Logo</a>
+
+            </div>
+
+            <div class="collapse navbar-collapse" id="myNavbar">
+
+                <ul class="nav navbar-nav navbar-right">
+
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">BAND</a></li>
+                    <li><a href="#">TOUR</a></li>
+                    <li><a href="#">CONTACT</a></li>
+
+                    <li class="dropdown">
+                        <a class="dropdown-toggle" data-toggle="dropdown" href="#">
+                            MORE <span class="caret"></span>
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Merchandise</a></li>
+                            <li><a href="#">Extras</a></li>
+                            <li><a href="#">Media</a></li>
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+
+        <ol class="carousel-indicators">
+
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+
+            <li data-target="#myCarousel" data-slide-to="2"></li>
+
+        </ol>
+
+
+
+        <div class="carousel-inner">
+
+            <div class="item active">
+
+                <img src="https://www.w3schools.com/w3images/la.jpg" alt="Los Angeles">
+
+                <div class="carousel-caption">
+                    <h3>LA</h3>
+                    <p>Even though the traffic was a mess, we had the best time playing at Venice Beach!</p>
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <img src="https://www.w3schools.com/w3images/chicago.jpg" alt="Chicago">
+
+                <div class="carousel-caption">
+                    <h3>Chicago</h3>
+                    <p>Thank you, Chicago - A night we won't forget.</p>
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <img src="https://www.w3schools.com/w3images/ny.jpg" alt="New York">
+
+                <div class="carousel-caption">
+                    <h3>New York</h3>
+                    <p>The atmosphere in New York is lorem ipsum.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+
+            <span class="glyphicon glyphicon-chevron-left"></span>
+
+        </a>
+
+
+
+        <a class="right carousel-control" href="#myCarousel" data-slide="next">
+
+            <span class="glyphicon glyphicon-chevron-right"></span>
+
+        </a>
+
+    </div>
+
+    <section id="band" class="container text-center py-5">
+
+        <h2 class="band-heading">THE BAND</h2>
+        <p class="text-muted fst-italic mb-4">We love music.</p>
+
+        <p class="text-secondary band-text mx-auto">
+            We have created a fictional band website. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+            et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+            ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+            dolore eu fugiat nulla pariatur.
+        </p>
+
+        <div class="row mt-5">
+
+            <div class="col-md-4 mb-4">
+                <p class="mb-3">Name</p>
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" class="rounded-circle band-img"
+                    alt="Band member">
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <p class="mb-3">Name</p>
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" class="rounded-circle band-img"
+                    alt="Band member">
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <p class="mb-3">Name</p>
+                <img src="https://www.w3schools.com/w3images/bandmember.jpg" class="rounded-circle band-img"
+                    alt="Band member">
+            </div>
+
+        </div>
+
+        <section id="tour" class="tour-section py-5">
+
+            <div class="container text-center">
+
+                <h2 class="tour-heading">TOUR DATES</h2>
+
+                <p class="text-white fst-italic">
+                    Lorem ipsum dolor sit amet. We'll play you some music.
+                    <br>
+                    Remember to book your tickets!
+                </p>
+
+
+                <div class="tour-list text-start mt-5">
+
+                    <div class="tour-month">
+                        September
+                        <span class="badge bg-danger ms-3">Sold Out</span>
+                    </div>
+
+                    <div class="tour-month">
+                        October
+                        <span class="badge bg-danger ms-3">Sold Out</span>
+                    </div>
+
+                    <div class="tour-month">
+                        November
+                        <span class="badge bg-secondary float-end rounded-circle">3</span>
+                    </div>
+
+                </div>
+
+
+                <div class="row mt-4 text-dark">
+
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card tour-card">
+                            <img src="https://www.w3schools.com/w3images/paris.jpg" class="card-img-top" alt="Paris">
+
+                            <div class="card-body text-start">
+                                <h5 class="card-title">Paris</h5>
+
+                                <p class="text-muted">
+                                    Friday 27 November 2015
+                                </p>
+
+                                <button class="btn btn-dark rounded-0">
+                                    Buy Tickets
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card tour-card">
+                            <img src="https://www.w3schools.com/w3images/newyork.jpg" class="card-img-top"
+                                alt="New York">
+
+                            <div class="card-body text-start">
+                                <h5 class="card-title">New York</h5>
+
+                                <p class="text-muted">
+                                    Saturday 28 November 2015
+                                </p>
+
+                                <button class="btn btn-dark rounded-0">
+                                    Buy Tickets
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-4 mb-4">
+                        <div class="card tour-card">
+                            <img src="https://www.w3schools.com/w3images/sanfran.jpg" class="card-img-top"
+                                alt="San Francisco">
+
+                            <div class="card-body text-start">
+                                <h5 class="card-title">San Francisco</h5>
+
+                                <p class="text-muted">
+                                    Sunday 29 November 2015
+                                </p>
+
+                                <button class="btn btn-dark rounded-0">
+                                    Buy Tickets
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="container py-5" id="contact">
+            <h3 class="text-center mb-3">C o n t a c t</h3>
+            <p class="text-center text-muted">We love our fans!</p>
+
+            <div class="row mt-4">
+
+                <div class="col-md-4 mb-4">
+                    <p>Fan? Drop a note.</p>
+                    <p>📍 Chicago, US</p>
+                    <p>📱 Phone: +00 1515151515</p>
+                    <p>✉ Email: mail@mail.com</p>
+                </div>
+
+                <div class="col-md-8">
+                    <form>
+                        <div class="row mb-3">
+                            <div class="col-md-6 mb-2">
+                                <input type="text" class="form-control" placeholder="Name">
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <input type="email" class="form-control" placeholder="Email">
+                            </div>
+                        </div>
+
+                        <textarea class="form-control mb-3" rows="5" placeholder="Comment"></textarea>
+
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-dark rounded-0">
+                                Send
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+
+            <div class="mt-5">
+                <h3 class="text-center mb-4">
+                    F r o m T h e B l o g
+                </h3>
+
+                <ul class="nav nav-tabs">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Mike</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Chandler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Peter</a>
+                    </li>
+                </ul>
+
+                <div class="border-top pt-3">
+                    <h3>Mike Ross, Manager</h3>
+                    <p class="text-muted">
+                        Man, we've been on the road for some time now.
+                        Looking forward to lorem ipsum.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="container-fluid">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d218962.34262970765!2d74.62912!3d30.9624832!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796295698487!5m2!1sen!2sin"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+        <footer class="container-fluid bg-4 text-center"
+            style="background-color: #2f2f2f; color: white; padding: 40px;">
+            <p>Bootstrap Theme Made By <a href="https://www.w3schools.com">www.w3schools.com</a></p>
+        </footer>
+
+
+</body>
+
+</html>
